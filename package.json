@@ -1,0 +1,19 @@
+{
+  "name": "ripple-type-args-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check:compiled": "node check-compiled-output.mjs"
+  },
+  "dependencies": {
+    "ripple": "0.3.3"
+  },
+  "devDependencies": {
+    "@ripple-ts/vite-plugin": "0.3.3",
+    "typescript": "6.0.2",
+    "vite": "8.0.2"
+  }
+}
